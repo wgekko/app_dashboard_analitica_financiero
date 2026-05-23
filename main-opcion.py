@@ -18,7 +18,7 @@ try:
 except ImportError:
     RUST_AVAILABLE = False
 
-st.set_page_config(page_title="Dashboard Modelos Estadísticos y Cuantitativos", layout="wide")
+st.set_page_config(page_title="Dashboard Modelos Estadísticos y Cuantitativos", layout="wide", page_icon=":analytics:")
 
 st.subheader("Dashboard Avanzado: Modelos Estadísticos y Cuantitativos")
 if RUST_AVAILABLE:
