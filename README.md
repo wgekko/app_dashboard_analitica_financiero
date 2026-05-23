@@ -48,3 +48,16 @@ Este sistema abandona el enfoque predictivo ingenuo de precios nominales y adopt
 
 ### Instalación del Entorno
 1. Clonar el repositorio.
+https://github.com/wgekko/app_dashboard_analitica_financiero.git
+
+
+video demo
+
+
+
+
+
+
+
+
+
